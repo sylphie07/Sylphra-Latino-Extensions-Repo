@@ -1,0 +1,21 @@
+[
+  {
+    "fileHash": "sha256-6580a9fc377e2f8b744d4e8ee0a1e66096755f8cd326869cfd8c510f1139ced8",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/sylphie07/Sylphra-Latino-Extensions-Repo",
+    "fileSize": 12694,
+    "status": 3,
+    "language": "es",
+    "authors": [
+      "Sylphra"
+    ],
+    "tvTypes": [
+      "Movie"
+    ],
+    "version": 2,
+    "internalName": "ExampleCatalog",
+    "description": "Catálogo de películas de Internet Archive con licencia CC0 o Public Domain Mark y metadatos de idioma español. Solo metadatos; sin reproducción.",
+    "url": "https://raw.githubusercontent.com/sylphie07/Sylphra-Latino-Extensions-Repo/main/ExampleCatalog.cs3",
+    "name": "ExampleCatalog"
+  }
+]
