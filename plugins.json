@@ -1,21 +1,22 @@
 [
   {
-    "fileHash": "b55da1d1b96ed914ea4cbb0b5cfc7d6ff791545ba99916579d978f485e0968fe",
+    "fileHash": "sha256-069c9241eb929a821798590c70aa3a53d1c79b3f1493fb8b27bf8749267f2e16",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/sylphie07/Sylphra-Latino-Extensions-Repo",
-    "fileSize": 12206,
+    "fileSize": 16435,
     "status": 3,
     "language": "es",
     "authors": [
       "Sylphra"
     ],
     "tvTypes": [
-      "Movie"
+      "Movie",
+      "TvSeries"
     ],
-    "version": 2,
+    "version": 3,
     "internalName": "ExampleCatalog",
-    "description": "Catálogo de películas de Internet Archive con licencia CC0 o Public Domain Mark y metadatos de idioma español. Solo metadatos; sin reproducción.",
-    "url": "https://raw.githubusercontent.com/sylphie07/Sylphra-Latino-Extensions-Repo/main/ExampleCatalog.cs3",
+    "description": "Catálogo de películas y series mediante TMDB. Metadatos localizados en español latinoamericano; no verifica pistas de audio ni incluye reproducción.",
+    "url": "https://raw.githubusercontent.com/sylphie07/Sylphra-Latino-Extensions-Repo/main/ExampleCatalog%281%29.cs3",
     "name": "ExampleCatalog"
   }
 ]
