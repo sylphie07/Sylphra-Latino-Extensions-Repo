@@ -1,0 +1,22 @@
+[
+  {
+    "fileHash": "sha256-3896ea18f3ef6efb5b0c4fd57514e9c43e450a697b44a324806b37894d3059d7",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/sylphie07/Sylphra-Latino-Extensions-Repo",
+    "fileSize": 16730,
+    "status": 3,
+    "language": "es",
+    "authors": [
+      "Sylphra"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 3,
+    "internalName": "ExampleCatalog",
+    "description": "Catálogo de películas y series mediante TMDB. Metadatos localizados en español latinoamericano; no verifica pistas de audio ni incluye reproducción.",
+    "url": "https://raw.githubusercontent.com/sylphie07/Sylphra-Latino-Extensions-Repo/main/ExampleCatalog.cs3",
+    "name": "ExampleCatalog"
+  }
+]
