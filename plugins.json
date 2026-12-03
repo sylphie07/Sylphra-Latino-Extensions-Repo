@@ -16,7 +16,7 @@
     "version": 3,
     "internalName": "ExampleCatalog",
     "description": "Catálogo de películas y series mediante TMDB. Metadatos localizados en español latinoamericano; no verifica pistas de audio ni incluye reproducción.",
-    "url": "https://raw.githubusercontent.com/sylphie07/Sylphra-Latino-Extensions-Repo/main/ExampleCatalog%281%29.cs3",
+    "url": "https://raw.githubusercontent.com/sylphie07/Sylphra-Latino-Extensions-Repo/main/ExampleCatalog.cs3",
     "name": "ExampleCatalog"
   }
 ]
